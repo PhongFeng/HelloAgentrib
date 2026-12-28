@@ -1665,7 +1665,7 @@ window.__HELLO_AGENTRIB_DATA__ = {
     ]
   },
   "radar": {
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-28",
     "roadmapVersion": "2026.Q4",
     "ringMeta": {
       "adopt": {
@@ -1966,6 +1966,81 @@ window.__HELLO_AGENTRIB_DATA__ = {
     ],
     "feed": [
       {
+        "id": "gh-openclaw-openclaw-v2026.12.22",
+        "date": "2026-12-28",
+        "source": "OpenClaw (GitHub)",
+        "tag": "Harness",
+        "title": {
+          "zh": "OpenClaw 发布 v2026.12.22",
+          "en": "OpenClaw released v2026.12.22"
+        },
+        "summary": {
+          "zh": "2026.12.22 Highlights - Long chats keep their first message when summarized, and forks preserve the rewritten history. (232860) (232837) Thanks @daniel-lxs. - …",
+          "en": "2026.12.22 Highlights - Long chats keep their first message when summarized, and forks preserve the rewritten history. (232860) (232837) Thanks @daniel-lxs. - …"
+        },
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.22"
+      },
+      {
+        "id": "gh-anthropics-claude-code-v2.1.358",
+        "date": "2026-12-24",
+        "source": "Claude Code (GitHub)",
+        "tag": "Harness",
+        "title": {
+          "zh": "Claude Code 发布 v2.1.358",
+          "en": "Claude Code released v2.1.358"
+        },
+        "summary": {
+          "zh": "What's changed - Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf , instead of asking or refusing",
+          "en": "What's changed - Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf , instead of asking or refusing"
+        },
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+      },
+      {
+        "id": "gh-huggingface-smolagents-v1.26.2",
+        "date": "2026-12-24",
+        "source": "smolagents (GitHub)",
+        "tag": "Framework",
+        "title": {
+          "zh": "smolagents 发布 v1.26.2",
+          "en": "smolagents released v1.26.2"
+        },
+        "summary": {
+          "zh": "Bug Fixes 🐛 Give each GradioUI session its own agent by @albertvillanova in https://github.com/huggingface/smolagents/commit/06827ae Each browser session now …",
+          "en": "Bug Fixes 🐛 Give each GradioUI session its own agent by @albertvillanova in https://github.com/huggingface/smolagents/commit/06827ae Each browser session now …"
+        },
+        "url": "https://github.com/huggingface/smolagents/releases/tag/v1.26.2"
+      },
+      {
+        "id": "gh-openai-codex-rust-v0.180.0",
+        "date": "2026-12-23",
+        "source": "OpenAI Codex (GitHub)",
+        "tag": "Harness",
+        "title": {
+          "zh": "OpenAI Codex 发布 rust-v0.180.0",
+          "en": "OpenAI Codex released rust-v0.180.0"
+        },
+        "summary": {
+          "zh": "New Features - Set reasoning effort with --effort in codex exec and codex review. Local runs also support --verbosity and --reasoning-summary. (68370, 68374, 6…",
+          "en": "New Features - Set reasoning effort with --effort in codex exec and codex review. Local runs also support --verbosity and --reasoning-summary. (68370, 68374, 6…"
+        },
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
+      },
+      {
+        "id": "gh-langchain-ai-langgraph-1.3.6",
+        "date": "2026-12-22",
+        "source": "LangGraph (GitHub)",
+        "tag": "Orchestration",
+        "title": {
+          "zh": "LangGraph 发布 1.3.6",
+          "en": "LangGraph released 1.3.6"
+        },
+        "summary": {
+          "zh": "Changes since 1.3.5 release(checkpoint): 4.4.2, langgraph 1.3.6 (10290) feat(langgraph): let TranscriptChannel give each entry its search text (10282) fix(lang…",
+          "en": "Changes since 1.3.5 release(checkpoint): 4.4.2, langgraph 1.3.6 (10290) feat(langgraph): let TranscriptChannel give each entry its search text (10282) fix(lang…"
+        },
+        "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.6"
+      },
+      {
         "id": "gh-openai-codex-rust-v0.180.0-alpha.22",
         "date": "2026-12-22",
         "source": "OpenAI Codex (GitHub)",
@@ -1979,6 +2054,21 @@ window.__HELLO_AGENTRIB_DATA__ = {
           "en": "Release 0.180.0-alpha.22"
         },
         "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.22"
+      },
+      {
+        "id": "rss-aHR0cHM6Ly9odWdn",
+        "date": "2026-12-21",
+        "source": "Hugging Face Blog",
+        "tag": "Ecosystem",
+        "title": {
+          "zh": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+        },
+        "summary": {
+          "zh": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+        },
+        "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
       },
       {
         "id": "gh-anthropics-claude-code-v2.1.354",
@@ -2012,18 +2102,18 @@ window.__HELLO_AGENTRIB_DATA__ = {
       },
       {
         "id": "rss-aHR0cHM6Ly9odWdn",
-        "date": "2026-12-21",
+        "date": "2026-12-18",
         "source": "Hugging Face Blog",
         "tag": "Ecosystem",
         "title": {
-          "zh": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-          "en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+          "zh": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "en": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
         },
         "summary": {
-          "zh": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-          "en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+          "zh": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "en": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
         },
-        "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+        "url": "https://huggingface.co/blog/qwen4-harness-adapters"
       },
       {
         "id": "gh-langchain-ai-langgraph-langgraph==1.3.5",
@@ -2039,21 +2129,6 @@ window.__HELLO_AGENTRIB_DATA__ = {
           "en": "Changes since 1.3.4 release(prebuilt): 1.2.0, langgraph 1.3.5 ( 10228 )"
         },
         "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.5"
-      },
-      {
-        "id": "rss-aHR0cHM6Ly9odWdn",
-        "date": "2026-12-18",
-        "source": "Hugging Face Blog",
-        "tag": "Ecosystem",
-        "title": {
-          "zh": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-          "en": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
-        },
-        "summary": {
-          "zh": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-          "en": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
-        },
-        "url": "https://huggingface.co/blog/qwen4-harness-adapters"
       },
       {
         "id": "rss-aHR0cHM6Ly9odWdn",
@@ -2125,8 +2200,8 @@ window.__HELLO_AGENTRIB_DATA__ = {
           "en": "browser-use released 1.0.12"
         },
         "summary": {
-          "zh": "Stealth browser infrastructure for AI agents. The action highlight is drawn with the DevTools overlay, not an element injected into the page: pages and their s…",
-          "en": "Stealth browser infrastructure for AI agents. The action highlight is drawn with the DevTools overlay, not an element injected into the page: pages and their s…"
+          "zh": "Stealth browser infrastructure for AI agents. - The action highlight is drawn with the DevTools overlay, not an element injected into the page: pages and their…",
+          "en": "Stealth browser infrastructure for AI agents. - The action highlight is drawn with the DevTools overlay, not an element injected into the page: pages and their…"
         },
         "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.12"
       },
@@ -2185,8 +2260,8 @@ window.__HELLO_AGENTRIB_DATA__ = {
           "en": "MCP Spec released 2026-07-28"
         },
         "summary": {
-          "zh": "This release marks the stable release of the 2026-07-28 revision of the Model Context Protocol. The specification is available on the official Model Context Pr…",
-          "en": "This release marks the stable release of the 2026-07-28 revision of the Model Context Protocol. The specification is available on the official Model Context Pr…"
+          "zh": "This release marks the stable release of the 2026-07-28 revision of the Model Context Protocol. The specification is available on the [official Model Context P…",
+          "en": "This release marks the stable release of the 2026-07-28 revision of the Model Context Protocol. The specification is available on the [official Model Context P…"
         },
         "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/releases/tag/2026-07-28"
       }

@@ -107,13 +107,13 @@
 
 ## 最新前沿技术雷达（每周自动更新）
 
-> 本仓库通过 [`radar.yml`](.github/workflows/radar.yml) 每周一自动抓取 Claude Code、Codex、OpenClaw、MCP Spec、LangGraph、browser-use 与官方博客动态，并**自动提 PR** 供审阅合并。查看完整四象限雷达：[docs/radar/latest.md](docs/radar/latest.md)（最近更新：`2026-12-22`）。
+> 本仓库通过 [`radar.yml`](.github/workflows/radar.yml) 每周一自动抓取 Claude Code、Codex、OpenClaw、MCP Spec、LangGraph、browser-use 与官方博客动态，并**自动提 PR** 供审阅合并。查看完整四象限雷达：[docs/radar/latest.md](docs/radar/latest.md)（最近更新：`2026-12-28`）。
 
-- **2026-12-22** `Harness` — [OpenAI Codex 发布 rust-v0.180.0-alpha.22](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.22)（OpenAI Codex (GitHub)）
-- **2026-12-21** `Harness` — [Claude Code 发布 v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)（Claude Code (GitHub)）
-- **2026-12-21** `Harness` — [OpenClaw 发布 openclaw 2026.12.18-beta.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.3)（OpenClaw (GitHub)）
-- **2026-12-21** `Ecosystem` — [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)（Hugging Face Blog）
-- **2026-12-18** `Orchestration` — [LangGraph 发布 langgraph==1.3.5](https://github.com/langchain-ai/langgraph/releases/tag/1.3.5)（LangGraph (GitHub)）
+- **2026-12-28** `Harness` — [OpenClaw 发布 v2026.12.22](https://github.com/openclaw/openclaw/releases/tag/v2026.12.22)（OpenClaw (GitHub)）
+- **2026-12-24** `Harness` — [Claude Code 发布 v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)（Claude Code (GitHub)）
+- **2026-12-24** `Framework` — [smolagents 发布 v1.26.2](https://github.com/huggingface/smolagents/releases/tag/v1.26.2)（smolagents (GitHub)）
+- **2026-12-23** `Harness` — [OpenAI Codex 发布 rust-v0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0)（OpenAI Codex (GitHub)）
+- **2026-12-22** `Orchestration` — [LangGraph 发布 1.3.6](https://github.com/langchain-ai/langgraph/releases/tag/1.3.6)（LangGraph (GitHub)）
 
 ---
 
